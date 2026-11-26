@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist/vocestoons-angular/browser"
+
+# SPA fallback rewrite (exclude static files like /__forms.html automatically)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
